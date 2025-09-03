@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+
+    <head>
+        <!-- Basic Page Needs -->
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>FreshMart - Organic, Fresh Food, Farm Store</title>
+
+        <meta name="keywords" content="Organic, Fresh Food, Farm Store">
+        <meta name="description" content="FreshMart - Organic, Fresh Food, Farm Store HTML Template">
+        <meta name="author" content="tivatheme">
+
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="img/favicon.png" type="image/png">
+
+        <!-- Mobile Meta -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Playfair+Display:300,400,700" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.1/sweetalert2.min.css" rel="stylesheet">
+
+        <!-- Vendor CSS -->
+        <link rel="stylesheet" href="libs/bootstrap/css/bootstrap.css">
+        <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="libs/font-material/css/material-design-iconic-font.min.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/nivo-slider.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/animate.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/style.css">
+        <link rel="stylesheet" href="libs/owl.carousel/assets/owl.carousel.min.css">
+        <link rel="stylesheet" href="libs/slider-range/css/jslider.css">
+
+        <!-- Template CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/reponsive.css">
+        <link rel="stylesheet" href="css/notification.css">
+    </head>
+
+    <body class="home home-1" onload="loadProductData();">
+        <div id="all">
+            <!-- Header -->
+            <header id="header">
+                <!-- Topbar -->
+                <div class="topbar">
+                    <!-- Close Topbar -->
+                    <div class="close-topbar">
+                        <i class="zmdi zmdi-close"></i>
+
+                    </div>
+
+                    <!-- Topbar Content -->
+                    <div class="container topbar-content">
+                        <div class="row">
+                            <!-- Topbar Left -->
+                            <div class="col-md-7 col-sm-7 col-xs-12">
+                                <div class="topbar-left d-flex">
+                                    
+                                </div>
+                            </div>
+
+                            <!-- Topbar Right -->
+                            <div class="col-md-5 col-sm-5 col-xs-12">
+                                <div class="topbar-right d-flex justify-content-end">
+                                    <!-- My Account -->
+                                    <div class="dropdown account">
+                                        <div class="dropdown-toggle" data-toggle="dropdown">
+                                            My Account
+                                        </div>
+                                        <div class="dropdown-menu">
+                                            <div class="item">
+                                                <a href="index.html" title="Log in to your customer account"><i
+                                                        class="fa fa-cog"></i>Log as User</a>
+                                            </div>
+                                            <div class="item">
+                                                <a href="freshMartAdminDashboard.html" title="Log in to your customer account"><i
+                                                        class="fa fa-cog"></i>Load Reports</a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Language -->
+
+
+                                    <!-- Currency -->
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Open Topbar -->
+                    <div class="container active">
+                        <div id="toggle-topbar"><i class="zmdi zmdi-plus"></i></div>
+                    </div>
+                </div>
+
+                <!-- Header Top -->
+                <div class="header-top">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Search -->
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="form-search">
+                                    <form action="#" method="get">
+
+
+                                    </form>
+                                </div>
+                            </div>
+
+                            <!-- Logo -->
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <img class="img-responsive" src="img/logo.png" alt="Logo">
+                                    </a>
+                                </div>
+
+                                <span id="toggle-mobile-menu"><i class="zmdi zmdi-menu"></i></span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Main Menu -->
+                <div id="main-menu">
+
+            </header>
+
+
+            <!-- Main Content -->
+            <div id="content" class="site-content" >
+                <!-- Breadcrumb -->
+                <div id="breadcrumb">
+                    <div class="container">
+                        <h2 class="title">Admin Dashmoard</h2>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <div class="page-checkout">
+                        <div class="row">
+                            <div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+
+                                <div class="panel-group" id="accordion">
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading">
+                                            <h4 class="panel-title">
+                                                <a class="accordion-toggle collapsed" data-toggle="collapse"
+                                                   data-parent="#accordion" href="#collapseOne">
+                                                    Manaage System
+                                                </a>
+                                            </h4>
+                                        </div>
+                                        <div id="collapseOne" class="accordion-body collapse" style="height: 0px;">
+                                            <div class="panel-body">
+                                                <form action="#" id="formaddress" method="post" class="form-horizontal">
+
+                                                    <div class="form-group row">
+
+                                                        <div class="col-md-6">
+
+                                                            <label>Brand</label>
+                                                            <select class="form-control" id="brand2">
+                                                                <option value="0">Registered Brands</option>
+
+                                                            </select>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <label>Add New Brand</label>
+                                                            <input type="text" value="" class="form-control" id="Nbrand">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group row">
+                                                        <div class="col-md-12 text-center">
+                                                            <input type="" value="Registere New Brand" name="proceed"
+                                                                   class="btn btn-primary" onclick="Brandreg();">
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="form-group row">
+                                                        <div class="col-md-6">
+                                                            <label>Category</label>
+                                                            <select class="form-control" id="categories2">
+                                                                <option value="0">Registered Categorys</option>
+
+                                                            </select>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <label>Add New Categorys </label>
+                                                            <input type="text" value="" class="form-control" id="NCat">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group row">
+                                                        <div class="col-md-12 text-center">
+                                                            <input type=" " value="Register New Categorys"
+                                                                   name="proceed" class="btn btn-primary" onclick="Catreg();">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group row">
+                                                        <div class="col-md-6">
+                                                            <label>City</label>
+                                                            <select class="form-control" id="city">
+                                                                <option value="0">Registered City</option>
+
+                                                            </select>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <label>Add New City</label>
+                                                            <input type="text" value="" class="form-control" id="Ncity">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group row">
+                                                        <div class="col-md-12 text-center">
+                                                            <input type=" " value="Register New City" name="proceed"
+                                                                   class="btn btn-primary" onclick="CityReg();">
+                                                        </div>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading">
+                                            <h4 class="panel-title">
+                                                <a class="accordion-toggle collapsed" data-toggle="collapse"
+                                                   data-parent="#accordion" href="#collapseTwo">
+                                                    Product Registration
+                                                </a>
+                                            </h4>
+                                        </div>
+
+                                        <div id="collapseTwo" class="accordion-body collapse" style="height: 0px;">
+                                            <div class="panel-body">
+
+                                                <div class="form-group">
+                                                    <div class="col-md-12">
+                                                        <span class="remember-box checkbox">
+
+                                                        </span>
+                                                    </div>
+                                                </div>
+                                                <p class="text-danger" id="message"></p>
+
+                                                <div class="form-group-row">
+                                                    <div class="col-md-4">
+                                                        <label>Brand</label>
+
+                                                        <select class="form-control" id="brand">
+                                                            <option value="1">Select a Brand</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-4">
+                                                        <label>Category</label>
+                                                        <select class="form-control" id="categorie">
+                                                            <option value="1">Select a Category</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-4">
+                                                        <label>Type</label>
+                                                        <select class="form-control" id="type">
+                                                            <option value="0">Select a Type</option>
+
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-12">
+                                                        <br>
+                                                        <label>Product Name</label>
+                                                        <input type="text" value=" " class="form-control" id="product_name">
+                                                    </div>
+                                                    <div class="col-md-12">
+                                                        <br>
+                                                        <label>Description</label>
+                                                        <textarea class="form-control" rows="3"
+                                                                  placeholder="Product Description" id="description"></textarea>
+                                                    </div>
+                                                </div>
+
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Product Image</label>
+                                                        <input type="file" value="" accept="image/*" class="form-control" id="img1">
+
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Product Image</label>
+                                                        <input type="file" value="" accept="image/*" class="form-control" id="img2">
+
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Product Image</label>
+                                                        <input type="file" value="" accept="image/*" class="form-control" id="img3">
+
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Product Image</label>
+                                                        <input type="file" value="" accept="image/*" class="form-control" id="img5">
+
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Product Image</label>
+                                                        <input type="file" accept="image/*" value="" class="form-control" id="img4">
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row text-center">
+                                                    <div class="col-md-12 text-center">
+                                                        <br>
+                                                        <input type="submit" value="Register New Product" name="proceed"
+                                                               class="btn btn-primary" onclick="saveProduct();">
+                                                    </div>
+                                                </div>
+
+
+                                                <div class="form-group-row">
+                                                    <div class="col-md-8">
+                                                        <label>Product</label>
+                                                        <select class="form-control" id="Sproduct">
+                                                            <option value="0">Select a Product</option>
+
+                                                        </select>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <label>Select Unit</label>
+                                                        <select class="form-control" id="SUnit">
+                                                            <option value="0">Select a Units</option>
+
+                                                        </select>
+                                                    </div>
+
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Quantity</label>
+                                                        <input type="text" value="" class="form-control" id="SQty">
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Price</label>
+                                                        <input class="form-control" rows="3"
+                                                               placeholder="Product Price" id="Sprice"></input>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Manufactured Date</label>
+                                                        <input type="date" value=" " class="form-control" id="Smfd">
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <br>
+                                                        <label>Expired Date</label>
+                                                        <input type="date" class="form-control" rows="3"
+                                                               placeholder="Product Price" id="Sexp"></input>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group-row text-center">
+                                                    <div class="col-md-12 text-center">
+                                                        <br>
+                                                        <input type="submit" value="Add Stock Product" name="proceed"
+                                                               class="btn btn-primary" onclick="saveStock();">
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading">
+                                            <h4 class="panel-title">
+                                                <a class="accordion-toggle collapsed" data-toggle="collapse"
+                                                   data-parent="#accordion" href="#collapseThree">
+                                                    Order History
+                                                </a>
+                                            </h4>
+                                        </div>
+                                        <div id="collapseThree" class="accordion-body collapse" style="height: 0px;">
+                                            <div class="panel-body">
+                                                <div class="form-group-row">
+                                                    <div class="col-md-12">
+                                                        <label>Order Status</label>
+                                                        <select class="form-control" id="orderStatus" onchange="setupOrderStatusFilter();">
+                                                            <option value="0">Select Status</option>
+                                                        </select>
+                                                    </div>
+
+
+                                                </div>
+                                                <div class="form-group-row">
+                                                    <div class="col-md-6">
+                                                        <br>
+
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <br>
+
+                                                    </div>
+                                                </div>
+
+                                                <table class="cart-summary table table-bordered">
+                                                    <thead>
+                                                        <tr>
+                                                            <th class="width-80 text-center">Image</th>
+                                                            <th>Name</th>
+                                                            <th class="width-100 text-center">Unit price</th>
+                                                            <th class="width-100 text-center">Qty</th>
+                                                            <th class="width-100 text-center">Total</th>
+                                                            <th class="width-101 text-center">Change Status</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <!-- Orders will be populated here by JavaScript -->
+                                                    </tbody>
+                                                </table>
+
+                                                <br>
+                                               
+                                            </div>
+                                        </div>
+                                    </div>
+                                     
+                                      
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Footer -->
+
+
+            <!-- Go Up button -->
+            <div class="go-up">
+                <a href="#">
+                    <i class="fa fa-long-arrow-up"></i>
+                </a>
+            </div>
+
+            <!-- Page Loader -->
+            <div id="page-preloader">
+                <div class="page-loading">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vendor JS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.1/sweetalert2.min.js"></script>
+        <script src="libs/jquery/jquery.js"></script>
+        <script src="libs/bootstrap/js/bootstrap.js"></script>
+        <script src="libs/jquery.countdown/jquery.countdown.js"></script>
+        <script src="libs/nivo-slider/js/jquery.nivo.slider.js"></script>
+        <script src="libs/owl.carousel/owl.carousel.min.js"></script>
+        <script src="libs/slider-range/js/tmpl.js"></script>
+        <script src="libs/slider-range/js/jquery.dependClass-0.1.js"></script>
+        <script src="libs/slider-range/js/draggable-0.1.js"></script>
+        <script src="libs/slider-range/js/jquery.slider.js"></script>
+        <script src="libs/elevatezoom/jquery.elevatezoom.js"></script>
+
+        <!-- Template CSS -->
+        <script src="js/main.js"></script>
+        <script src="js/notification.js"></script>
+        <script src="js/loadProducts.js"></script>
+
+
+    </body>
+
+
+</html>

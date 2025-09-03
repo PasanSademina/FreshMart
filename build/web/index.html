@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+
+    <head>
+        <!-- Basic Page Needs -->
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>FreshMart - Organic, Fresh Food, Farm Store HTML Template</title>
+
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="0">
+
+        <meta name="keywords" content="Organic, Fresh Food, Farm Store">
+        <meta name="description" content="FreshMart - Organic, Fresh Food, Farm Store HTML Template">
+        <meta name="author" content="tivatheme">
+
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="img/favicon.png" type="image/png">
+
+        <!-- Mobile Meta -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Playfair+Display:300,400,700" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.1/sweetalert2.min.css" rel="stylesheet">
+        <!-- Vendor CSS -->
+        <link rel="stylesheet" href="libs/bootstrap/css/bootstrap.css">
+        <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="libs/font-material/css/material-design-iconic-font.min.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/nivo-slider.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/animate.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/style.css">
+        <link rel="stylesheet" href="libs/owl.carousel/assets/owl.carousel.min.css">
+        <link rel="stylesheet" href="libs/slider-range/css/jslider.css">
+
+        <!-- Template CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/reponsive.css">
+    </head>
+
+    <body class="home home-1" onclick="loadData();">
+        <div id="all">
+            <!-- Header -->
+             <header id="header">
+                <!-- Topbar -->
+                <div class="topbar">
+                    <!-- Close Topbar -->
+                    <div class="close-topbar">
+                        <i class="zmdi zmdi-close"></i>
+                    </div>
+
+                    <!-- Topbar Content -->
+                    <div class="container topbar-content">
+                        <div class="row">
+                            <!-- Topbar Left -->
+                            <div class="col-md-7 col-sm-7 col-xs-12">
+                                <div class="topbar-left d-flex">
+
+                                </div>
+                            </div>
+
+                            <!-- Topbar Right -->
+                            <div class="col-md-5 col-sm-5 col-xs-12">
+                                <div class="topbar-right d-flex justify-content-end">
+                                    <!-- My Account -->
+                                    <div class="dropdown account">
+                                        <div class="dropdown-toggle" data-toggle="dropdown">
+                                            My Account
+                                        </div>
+                                        <div class="dropdown-menu">									
+                                            <div class="item">
+                                                <a href="User.html" title="Log in to your customer account"><i class="fa fa-cog"></i>My Account</a>
+                                            </div>
+                                            <div class="item">
+                                                <a href="user-login.html" title="Log in to your customer account"><i class="fa fa-sign-in"></i>Login</a>
+                                            </div>
+                                            <div class="item">
+                                                <a href="user-register.html" title="Register Account"><i class="fa fa-user"></i>Register</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Open Topbar -->
+                    <div class="container active">
+                        <div id="toggle-topbar"><i class="zmdi zmdi-plus"></i></div>
+                    </div>
+                </div>
+
+                <!-- Header Top -->
+                <div class="header-top">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Search -->
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="form-search">
+                                    
+                                </div>
+                            </div>
+
+                            <!-- Logo -->
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <img class="img-responsive" src="img/logo.png" alt="Logo">
+                                    </a>
+                                </div>
+
+                                <span id="toggle-mobile-menu"><i class="zmdi zmdi-menu"></i></span>
+                            </div>
+
+                            <!-- Cart -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Menu -->
+                <div id="main-menu">
+                    <ul class="menu">
+                        <li class="dropdown">
+                            <a href="index.html" title="Homepage">Home</a>
+                        </li>
+
+                        <li class="dropdown">
+                            <a href="advanceSearch.html" title="Product">Product</a>
+                        </li>
+
+                        <li>
+                            <a href="product-cart.html" title="About">Cart</a>
+                        </li>
+                    </ul>
+                </div>
+            </header>
+
+
+            <!-- Main Content -->
+            <div id="content" class="site-content">
+                <!-- Slideshow -->		
+                <div class="section slideshow">
+                    <div class="tiva-slideshow-wrapper">
+                        <div id="tiva-slideshow" class="nivoSlider">
+                            <a href="#">
+                                <img class="img-responsive" src="img/slideshow/home1-slideshow-1.jpg" alt="Slideshow Image">
+                            </a>
+                            <a href="#">
+                                <img class="img-responsive" src="img/slideshow/home1-slideshow-2.jpg" alt="Slideshow Image">
+                            </a>
+                            <a href="#">
+                                <img class="img-responsive" src="img/slideshow/home1-slideshow-3.jpg" alt="Slideshow Image">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Intro -->
+                <div class="section intro">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="intro-header">
+                                    <h3>Welcome to FreshMart - Where Nature Meets Your Table</h3>
+                                    <p>Discover the finest selection of farm-fresh vegetables and fruits, handpicked daily for your family. At FreshMart, we believe that great meals start with great ingredients. Step into our world of crisp, colorful, and nutritious produce that transforms every meal into a celebration of freshness.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="intro-left">
+                                    <div class="intro-item">
+                                        <p><img src="img/intro-icon-1.png" alt="Intro Image"></p>
+                                        <h4>Always Fresh</h4>
+                                        <p>Every sunrise brings new harvests to our shelves. Our produce arrives daily from trusted local farms, ensuring you get vegetables and fruits at their peak ripeness. We guarantee that what you see today was growing yesterday - that's our promise of ultimate freshness.</p>
+                                    </div>
+
+                                    <div class="intro-item">
+                                        <p><img src="img/intro-icon-3.png" alt="Intro Image"></p>
+                                        <h4>Super Healthy</h4>
+                                        <p>Packed with essential vitamins, minerals, and antioxidants, our carefully selected produce is your gateway to vibrant health. From immunity-boosting citrus to fiber-rich leafy greens, every bite nourishes your body and energizes your life. Eating healthy has never been this delicious !</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="effect">
+                                    <a href="#">
+                                        <img class="img-responsive" src="img/intro-1.png" alt="Intro Image">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                <div class="intro-right">
+                                    <div class="intro-item">
+                                        <p><img src="img/intro-icon-2.png" alt="Intro Image"></p>
+                                        <h4>100% Natural</h4>
+                                        <p>Our commitment to natural goodness means zero artificial preservatives, no harmful pesticides, and absolutely no genetic modifications. Just pure, wholesome produce the way nature intended - straight from soil to soul, keeping your family safe and healthy.</p>
+                                    </div>
+
+                                    <div class="intro-item">
+                                        <p><img src="img/intro-icon-4.png" alt="Intro Image"></p>
+                                        <h4>Premium Quality</h4>
+                                        <p>We don't just sell fruits and vegetables; we curate an exceptional experience. Each item is carefully inspected, hand-selected for perfection, and meets our rigorous quality standards. When you choose FreshMart, you're choosing the very best nature has to offer.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Product - Deals Of The Day -->
+                <div class="section products-block deals-of-day show-hover nav-color layout-2">
+                    <div class="block-title">
+                        <h2 class="title">Deals of <span>The Day</span></h2>
+                        <div class="sub-title">Looking to save while eating fresh? <br>Check out our daily handpicked deals on the freshest organic and inorganic fruits and vegetables.<br> Whether you're buying for the family or stocking up for the week, these offers are the best way to enjoy quality food at unbeatable prices. Hurry—limited stock, fresh every day!</div>
+                    </div>
+
+                    <div class="block-content">
+                         <div>
+                                <div class="srp-card-container" id="dls-card-container">
+                                    <div class="navigation-arrows">
+                                        <button id="dls-prev-btn" onclick="dlsGoToNextPage()" class="arrow-btn">
+                                            <i class="fa fa-chevron-up"></i>
+                                        </button>
+                                        <button id="dls-next-btn" onclick="dlsGoToPreviousPage()" class="arrow-btn">
+                                            <i class="fa fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+
+
+                <!-- Product - Best Sellers -->
+                <div class="section products-block product-tab nav-color show-hover nav-round best-sellers">
+                    <div class="block-title">
+                        <h2 class="title">Best <span>Sellers</span></h2>
+                        <div class="sub-title">Discover what keeps our customers coming back! From our legendary organic tomatoes bursting with flavor to our sweet, crisp apples that crunch with every bite, these are the stars of our collection. Join thousands of happy customers who've made these their kitchen essentials.</div>
+                    </div>
+
+                    <div class="block-content">
+                        <!-- Tab Navigation -->
+                        <div class="tab-nav">
+                            <ul>
+                                <li class="active">
+                                    <a data-toggle="tab" href="#all-products">
+                                        <img src="img/product/product-category-0.png" alt="All Product">
+                                        <span>All Products</span>
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- Tab Content -->
+                        <div class="tab-content">
+                            <!-- All Products -->
+                            <div>
+                                <div class="srp-card-container" id="srp-card-container">
+                                    <div class="navigation-arrows">
+                                        <button id="prev-btn" onclick="goToPreviousPage()" class="arrow-btn">
+                                            <i class="fa fa-chevron-up"></i>
+                                        </button>
+                                        <button id="next-btn" onclick="goToNextPage()" class="arrow-btn">
+                                            <i class="fa fa-chevron-down"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Banners -->
+                <div class="section banners-block">
+                    <div class="row margin-0">
+                        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 padding-0">
+                            <div class="banner-item effect">
+                                <a href="advanceSearch.html">
+                                    <img class="img-responsive" src="img/banner/home1-banner-1.png" alt="Banner 1">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 padding-0">
+                            <div class="banner-item effect">
+                                <a href="advanceSearch.html">
+                                    <img class="img-responsive" src="img/banner/home1-banner-2.png" alt="Banner 2">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 padding-0">
+                            <div class="banner-item effect">
+                                 <a href="advanceSearch.html">
+                                    <img class="img-responsive" src="img/banner/home1-banner-3.png" alt="Banner 3">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Product - New Arrivals -->
+            </div>
+
+
+            <!-- Testimonial -->
+            <div class="section testimonial">
+                <div class="container">
+                    <div class="row">
+                        <div class="testimonial-wrap owl-theme owl-carousel">
+                            <div class="item">
+                                <div class="image"><img src="img/testimonial-1.png" alt=""></div>
+                                <div class="content"><i class="fa fa-quote-left" aria-hidden="true"></i> Proin gravida nibh vel velit auctor aliquet. Aenean sollicudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vultate cursus a sit amet mauris. Proin gravida nibh vel velit .”</div>
+                                <div class="name">WILLIAM JAMES</div>
+                                <div class="job">Hairstyle</div>
+                            </div>
+
+                            <div class="item">
+                                <div class="image"><img src="img/testimonial-2.png" alt=""></div>
+                                <div class="content"><i class="fa fa-quote-left" aria-hidden="true"></i> Proin gravida nibh vel velit auctor aliquet. Aenean sollicudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vultate cursus a sit amet mauris. Proin gravida nibh vel velit .”</div>
+                                <div class="name">WILLIAM JAMES</div>
+                                <div class="job">Hairstyle</div>
+                            </div>
+
+                            <div class="item">
+                                <div class="image"><img src="img/testimonial-3.png" alt=""></div>
+                                <div class="content"><i class="fa fa-quote-left" aria-hidden="true"></i> Proin gravida nibh vel velit auctor aliquet. Aenean sollicudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vultate cursus a sit amet mauris. Proin gravida nibh vel velit .”</div>
+                                <div class="name">WILLIAM JAMES</div>
+                                <div class="job">Hairstyle</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Product - Category -->
+
+            <!-- Partners -->
+            <div class="section partners">
+                <div class="block-content">
+                    <div class="container">
+                        <div class="partners-wrap owl-theme owl-carousel">
+                            <a href="#"><img src="img/1.jpg" alt="Partner 1"></a>
+                            <a href="#"><img src="img/2.jpg" alt="Partner 1"></a>
+                            <a href="#"><img src="img/3.jpg" alt="Partner 1"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Latest News -->
+            <div class="section latest-news">
+                <div class="block-title">
+                    <div class="sub-title">From Our Blog</div>
+                    <h2 class="title">Latest <span>News</span></h2>
+                </div>
+
+                <div class="block-content">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                <div class="blog-item">
+                                    <div class="blog-image">
+                                        <a href="blog-detail.html" class="zoom-effect">
+                                            <img src="img/blog/blog-1.jpg" alt="Blog Image">
+                                        </a>		
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="blog-time">
+                                            <span><i class="zmdi zmdi-comments"></i>13 comment</span>
+                                            <span><i class="zmdi zmdi-calendar-note"></i>20 APRIl 2025</span>
+                                        </div>
+                                        <div class="blog-title"><a href="blog-detail.html">5 Best fruits to make you fresh and healthy</a></div>
+                                        <div class="blog-desc">Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy...</div>
+                                        <div class="readmore"><a href="blog-detail.html">Read more</a></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                                <div class="blog-item">
+                                    <div class="blog-image">
+                                        <a href="blog-detail.html" class="zoom-effect">
+                                            <img src="img/blog/blog-2.jpg" alt="Blog Image">
+                                        </a>
+                                    </div>
+                                    <div class="blog-info">
+                                        <div class="blog-time">
+                                            <span><i class="zmdi zmdi-comments"></i>13 comment</span>
+                                            <span><i class="zmdi zmdi-calendar-note"></i>20 APRIl 2025</span>
+                                        </div>
+                                        <div class="blog-title"><a href="blog-detail.html">5 Best fruits to make you fresh and healthy</a></div>
+                                        <div class="blog-desc">Best fruits to make you fresh and healthy...</div>
+                                        <div class="readmore"><a href="blog-detail.html">Read more</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Footer -->
+        <footer id="footer">
+            <div class="footer">
+                <!-- Footer Top -->
+                <div class="footer-top">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+                                <div class="block text">
+                                    <div class="block-content">
+                                        <a href="index.html" class="logo-footer">
+                                            <img src="img/logo-2.png" alt="Logo">
+                                        </a>
+
+                                        <div class="contact">
+                                            <div class="item d-flex">
+                                                <div class="item-left">
+                                                    <i class="zmdi zmdi-home"></i>
+                                                </div>
+                                                <div class="item-right">
+                                                    <span>No 178 Kandy Road Matale , Sri Lanka</span>
+                                                </div>
+                                            </div>
+                                            <div class="item d-flex">
+                                                <div class="item-left">
+                                                    <i class="zmdi zmdi-phone-in-talk"></i>
+                                                </div>
+                                                <div class="item-right">
+                                                    <span>+94 77 075 58 47<br>+94 71 076 58 47</span>
+                                                </div>
+                                            </div>
+                                            <div class="item d-flex">
+                                                <div class="item-left">
+                                                    <i class="zmdi zmdi-email"></i>
+                                                </div>
+                                                <div class="item-right">
+                                                    <span><a href="mailto:support@domain.com">psn69.2001@gmail.com</a><br><a href="mailto:contact@domain.com">contact@domain.com</a></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+                                <div class="block instagram">
+                                    <h2 class="block-title">Photo Instagram</h2>
+
+                                    <div class="block-content">
+                                        <div class="row margin-0">
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-1.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-2.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-3.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-4.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-5.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-6.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-7.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 padding-0">
+                                                <a href="#">
+                                                    <img src="img/instagram-8.png" alt="Instagram Image">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12">
+                                <div class="block newsletter">
+                                    <h2 class="block-title">Newsletter</h2>
+
+                                    <div class="block-content">
+                                        <p class="description">Sign up for newsletter to receive special offers and exclusive news about FreshMart products</p>
+                                        <form action="#" method="post">
+                                            <input type="text" placeholder="Enter Your Email">
+                                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <div class="block social">
+                                    <h2 class="block-title">Follow Us</h2>
+
+                                    <div class="block-content">
+                                        <ul>
+                                            <li><a href="#"><i class="zmdi zmdi-facebook"></i></a></li>
+                                            <li><a href="#"><i class="zmdi zmdi-twitter"></i></a></li>
+                                            <li><a href="#"><i class="zmdi zmdi-dribbble"></i></a></li>
+                                            <li><a href="#"><i class="zmdi zmdi-instagram"></i></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="payment-intro">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                    <div class="item d-flex">
+                                        <div class="item-left">
+                                            <img src="img/home1-payment-1.png" alt="Payment Intro">
+                                        </div>
+                                        <div class="item-right">
+                                            <h3 class="title">Free Shipping item</h3>
+                                            <div class="content">Proin gravida nibh vel velit auctor aliquet. Aenean lorem quis bibendum auctor</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                    <div class="item d-flex">
+                                        <div class="item-left">
+                                            <img src="img/home1-payment-2.png" alt="Payment Intro">
+                                        </div>
+                                        <div class="item-right">
+                                            <h3 class="title">Secured Payment</h3>
+                                            <div class="content">Proin gravida nibh vel velit auctor aliquet. Aenean lorem quis bibendum auctor</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                                    <div class="item d-flex">
+                                        <div class="item-left">
+                                            <img src="img/home1-payment-3.png" alt="Payment Intro">
+                                        </div>
+                                        <div class="item-right">
+                                            <h3 class="title">Money Back Guarantee</h3>
+                                            <div class="content">Proin gravida nibh vel velit auctor aliquet. Aenean lorem quis bibendum auctor</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-copyright">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-7 col-sm-7 col-xs-12">
+                            <div class="copyright"><a target="_blank" href="https://www.templateshub.net">Templates Hub</a></div>
+                        </div>
+
+                        <div class="col-lg-5 col-md-5 col-sm-5 col-xs-12 align-right">
+                            <div class="payment">
+                                <span>Payment Accept</span>
+                                <img src="img/payment.png" alt="Payment">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Newsletter Popup -->
+        <div class="newsletter-popup">
+            <div class="popup-wrap" id="newsletter-popup">
+                <div class="popup">
+                    <a class="close" href="#"><i class="zmdi zmdi-hc-fw zmdi-close"></i></a>
+
+                    <h3 class="block-title">Newsletter</h3>
+                    <p class="block-description">Sign up for newsletter to receive special offers and exclusive news about FreshMart products</p>
+
+                    <form action="#" method="post">
+                        <input type="text" placeholder="Enter Your Email">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+
+                    <div class="checkbox">
+                        <label><input type="checkbox"> Don’t show this popup again</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Go Up button -->
+        <div class="go-up">
+            <a href="#">
+                <i class="fa fa-long-arrow-up"></i>
+            </a>
+        </div>
+
+        <!-- Page Loader -->
+        <div id="page-preloader">
+            <div class="page-loading">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vendor JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.1/sweetalert2.min.js"></script>
+    <script src="libs/jquery/jquery.js"></script>
+    <script src="libs/bootstrap/js/bootstrap.js"></script>
+    <script src="libs/jquery.countdown/jquery.countdown.js"></script>
+    <script src="libs/nivo-slider/js/jquery.nivo.slider.js"></script>
+    <script src="libs/owl.carousel/owl.carousel.min.js"></script>
+    <script src="libs/slider-range/js/tmpl.js"></script>
+    <script src="libs/slider-range/js/jquery.dependClass-0.1.js"></script>
+    <script src="libs/slider-range/js/draggable-0.1.js"></script>
+    <script src="libs/slider-range/js/jquery.slider.js"></script>
+    <script src="libs/elevatezoom/jquery.elevatezoom.js"></script>
+
+    <!-- Template CSS -->
+    <script src="js/main.js"></script>
+    <script src="js/loadIndexData.js"></script>
+</body>
+
+
+</html>

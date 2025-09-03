@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>FreshMart - Organic, Fresh Food, Farm Store</title>
+
+        <meta name="keywords" content="Organic, Fresh Food, Farm Store">
+        <meta name="description" content="FreshMart - Organic, Fresh Food, Farm Store HTML Template">
+        <meta name="author" content="tivatheme">
+
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="img/favicon.png" type="image/png">
+
+        <!-- Mobile Meta -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Playfair+Display:300,400,700" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/limonte-sweetalert2/11.10.1/sweetalert2.min.css" rel="stylesheet">
+
+        <!-- Vendor CSS -->
+        <link rel="stylesheet" href="libs/bootstrap/css/bootstrap.css">
+        <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="libs/font-material/css/material-design-iconic-font.min.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/nivo-slider.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/animate.css">
+        <link rel="stylesheet" href="libs/nivo-slider/css/style.css">
+        <link rel="stylesheet" href="libs/owl.carousel/assets/owl.carousel.min.css">
+        <link rel="stylesheet" href="libs/slider-range/css/jslider.css">
+
+        <!-- Template CSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/reponsive.css">
+        <link rel="stylesheet" href="css/notification.css">
+
+    <link rel="stylesheet" href="css/admincss.css">
+    
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <button class="print-btn" onclick="goBack()">← Back</button>
+            
+            <div class="logo-area">
+                 <img src="img/logo-2.png" alt="alt"/>     
+            </div>
+            <button class="print-btn" onclick="printDashboard()">🖨️ Print</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Users Section -->
+        <div class="section">
+            <div class="section-header">📊 Registered Users</div>
+            <div class="table-container">
+                <div id="users-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading users data...
+                </div>
+                <table id="users-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Mobile</th>
+                            <th>Email</th>
+                            <th>Created At</th>
+                            <th>User Type</th>
+                        </tr>
+                    </thead>
+                    <tbody id="users-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Products Section -->
+        <div class="section">
+            <div class="section-header">📦 Products</div>
+            <div class="table-container">
+                <div id="products-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading products data...
+                </div>
+                <table id="products-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Product ID</th>
+                            <th>Product Name</th>
+                            <th>Category</th>
+                            <th>Brand</th>
+                            <th>Description</th>
+                            <th>Type</th>
+                        </tr>
+                    </thead>
+                    <tbody id="products-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Categories Section -->
+        <div class="section">
+            <div class="section-header">🏷️ Categories</div>
+            <div class="table-container">
+                <div id="categories-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading categories data...
+                </div>
+                <table id="categories-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Category ID</th>
+                            <th>Category Name</th>
+                        </tr>
+                    </thead>
+                    <tbody id="categories-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Brands Section -->
+        <div class="section">
+            <div class="section-header">🏢 Brands</div>
+            <div class="table-container">
+                <div id="brands-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading brands data...
+                </div>
+                <table id="brands-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Brand ID</th>
+                            <th>Brand Name</th>
+                        </tr>
+                    </thead>
+                    <tbody id="brands-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Types Section -->
+        <div class="section">
+            <div class="section-header">🔖 Types</div>
+            <div class="table-container">
+                <div id="types-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading types data...
+                </div>
+                <table id="types-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Type ID</th>
+                            <th>Type Name</th>
+                        </tr>
+                    </thead>
+                    <tbody id="types-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Stock Section -->
+        <div class="section">
+            <div class="section-header">📊 Stock Inventory</div>
+            <div class="table-container">
+                <div id="stock-loading" class="loading">
+                    <div class="spinner"></div>
+                    Loading stock data...
+                </div>
+                <table id="stock-table" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Stock ID</th>
+                            <th>Quantity</th>
+                            <th>MFD</th>
+                            <th>EXP</th>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Unit</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stock-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/adminJ.js"></script>
+</body>
+</html>
